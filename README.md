@@ -1,6 +1,6 @@
 # 40Degrees-Dev-Version
 LoadGit: sudo apt install git
-LoadRepo: git clone https://github.com/kim666489/40Degeers-Dev-Version
+LoadRepo: git clone https://github.com/kim666489/40Degrees-Dev-Version
 RunGame: ./40Degrees0.0.0.x86_64
 
 ``` Run on Terminal
